@@ -518,6 +518,7 @@ img {
   margin-bottom: 2.5rem;
 }
 
+.cv-section h2,
 .cv-section h3 {
   font-family: var(--font-sans);
   font-size: 0.88rem;
@@ -532,7 +533,7 @@ img {
 
 .cv-entry {
   display: grid;
-  grid-template-columns: 120px 1fr;
+  grid-template-columns: 155px 1fr;
   gap: 1rem;
   padding: 0.6rem 0;
   font-size: 0.95rem;
@@ -657,7 +658,7 @@ img {
 
 @media (max-width: 480px) {
   html {
-    font-size: 15px;
+    font-size: 16px;
   }
 
   .main-content {
@@ -692,3 +693,19 @@ img {
 .mt-2 { margin-top: 2rem; }
 .mb-2 { margin-bottom: 2rem; }
 .mt-3 { margin-top: 3rem; }
+
+/* Keep course details readable on narrow screens. */
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.table-scroll .teaching-table {
+  min-width: 560px;
+}
+
+a:focus-visible,
+.table-scroll:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 4px;
+}
